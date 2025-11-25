@@ -1,5 +1,6 @@
 """
 Tests for rate limiter - INCOMPLETE COVERAGE
+# Version: 1.0 - Initial test suite
 This file intentionally has gaps to test coverage analysis tools.
 """
 import pytest
